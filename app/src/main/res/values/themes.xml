@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Minimal base theme (no Material dependency) -->
+    <style name="Theme.NammaPustaka" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#5D4037</item>
+    </style>
+
+    <!-- Splash screen -->
+    <style name="Theme.NammaPustaka.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#5D4037</item>
+        <item name="postSplashScreenTheme">@style/Theme.NammaPustaka</item>
+    </style>
+
+</resources>

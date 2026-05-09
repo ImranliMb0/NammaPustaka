@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Pustaka</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_borrow">Borrow</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="nav_chatbot">Chatbot</string>
+
+    <!-- Kannada equivalents (used when locale = kn) -->
+    <string name="app_name_kn">ನಮ್ಮ ಪುಸ್ತಕ</string>
+    <string name="nav_catalog_kn">ಕ್ಯಾಟಲಾಗ್</string>
+    <string name="nav_borrow_kn">ಎರವಲು</string>
+    <string name="nav_leaderboard_kn">ಲೀಡರ್‌ಬೋರ್ಡ್</string>
+    <string name="nav_chatbot_kn">ಚಾಟ್‌ಬಾಟ್</string>
+
+    <!-- Status -->
+    <string name="available">Available</string>
+    <string name="borrowed">Borrowed</string>
+    <string name="overdue">Overdue</string>
+</resources>
